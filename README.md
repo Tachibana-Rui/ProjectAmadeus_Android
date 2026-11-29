@@ -1,5 +1,7 @@
 # Project Amadeus Android
 
+<img src="app/src/main/res/drawable-nodpi/amadeus_logo_colored.webp" alt="Amadeus Logo" width="220">
+
 这是 Project Amadeus 的 Android 客户端。手机显示红莉栖 Live2D，并提供文字、相机和麦克风输入。配对后，由 [ProjectAmadeus 电脑服务](https://github.com/Tachibana-Rui/ProjectAmadeus) 处理对话、图像理解、语音识别和角色语音。
 
 ## 主要功能
