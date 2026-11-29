@@ -1,8 +1,29 @@
 # Project Amadeus Android
 
-先部署 [ProjectAmadeus 电脑服务](https://github.com/Tachibana-Rui/ProjectAmadeus)。手机需要能访问服务的 HTTPS 地址，证书须受 Android 信任。
+这是 Project Amadeus 的 Android 客户端。手机显示红莉栖 Live2D，并提供文字、相机和麦克风输入。配对后，由 [ProjectAmadeus 电脑服务](https://github.com/Tachibana-Rui/ProjectAmadeus) 处理对话、图像理解、语音识别和角色语音。
+
+## 主要功能
+
+- **连接电脑**。扫描网页生成的二维码，或输入 4 位配对码。支持手机可达的 IPv4 和 IPv6 HTTPS 地址。
+- **对话和附件**。在手机上和角色聊天、语音输入，拍照或发送图片。导入视频后，Amadeus 会选取画面供模型理解。
+- **语音和视频通话**。在手机上发起并接听角色语音。开启视频时，电脑网页可以同步查看手机摄像头。
+- **手机工具与屏幕操作**。按需设置闹钟、访问日历、短信和通话记录。启用屏幕操作后，可以让 Amadeus 查看并操作指定 App。
+
+## 界面截图
+
+示例对话和手机功能设置，拍摄自实际运行的 Android 客户端。
+
+<table>
+  <tr><th>对话与 Live2D</th><th>手机功能设置</th></tr>
+  <tr>
+    <td valign="top"><img src="docs/screenshots/android-chat.png" width="340" alt="Android 上的示例对话和红莉栖 Live2D"></td>
+    <td valign="top"><img src="docs/screenshots/android-tools.png" width="340" alt="Android 上独立启用手机工具和屏幕操作的设置页"></td>
+  </tr>
+</table>
 
 ## 安装和连接
+
+先部署电脑服务。手机需要能访问服务的 HTTPS 地址，证书须受 Android 信任。
 
 1. 安装 [发布页的 APK](https://github.com/Tachibana-Rui/ProjectAmadeus_Android/releases/latest)，手机需 Android 8.0 或更新版本。
 2. 在 PC 网页打开「设置 → 连接 → Android 设备」，生成二维码。在 App 里点「扫码连接」。也可手动输入服务器地址和 4 位配对码，再在 PC 上确认。
