@@ -25,7 +25,7 @@
 
 ## 安装和连接
 
-先部署电脑服务。手机需要能访问服务的 HTTPS 地址，证书须受 Android 信任。
+先部署电脑服务，并在电脑上安装语音和检索模型。手机需要能访问服务的 HTTPS 地址，证书须受 Android 信任。[电脑端模型下载](https://github.com/Tachibana-Rui/ProjectAmadeus/blob/main/docs/MODEL_DOWNLOADS.md) · [AI 编程工具部署说明](https://github.com/Tachibana-Rui/ProjectAmadeus/blob/main/docs/DEPLOYMENT_AI.md)
 
 1. 安装 [发布页的 APK](https://github.com/Tachibana-Rui/ProjectAmadeus_Android/releases/latest)，手机需 Android 8.0 或更新版本。
 2. 在 PC 网页打开「设置 → 连接 → Android 设备」，生成二维码。在 App 里点「扫码连接」。也可手动输入服务器地址和 4 位配对码，再在 PC 上确认。
