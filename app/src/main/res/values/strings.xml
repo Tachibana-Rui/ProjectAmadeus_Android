@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_accessibility_description">在你确认的操作任务中查看所选应用的画面，并执行点击、滑动、输入或返回。屏幕上的停止按钮可结束本轮操作。</string>
+</resources>

@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+}
+
+dependencies {
+    // CaptureActivity uses ContextCompat and ActivityCompat at runtime.
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+}
+
+android {
+    namespace 'org.projectamadeus.mobile'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'org.projectamadeus.mobile'
+        minSdk 26
+        targetSdk 35
+        versionCode 9
+        versionName '0.2.7'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
